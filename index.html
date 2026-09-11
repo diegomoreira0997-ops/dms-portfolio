@@ -31,8 +31,8 @@
     <div class="logo">diego.silva --data</div>
     <nav>
       <a href="#sobre">Sobre</a>
-      <a href="#projetos">Projetos</a>
       <a href="#sql">SQL</a>
+      <a href="#projetos">Projetos</a>
       <a href="#contato">Contato</a>
     </nav>
   </div>
@@ -173,30 +173,39 @@
     <p class="sql-stat"><strong>110</strong> desafios resolvidos e documentados, do SELECT básico às window functions.</p>
 
     <div class="sql-examples">
-      <div class="sql-example">
-        <div class="ex-head"><span class="ex-num">01</span><h4>Consultas e Filtros</h4></div>
-        <p class="ex-question">Liste todas as vendas cujo valor seja maior que 500.</p>
+      <details class="sql-example" open>
+        <summary>
+          <span class="ex-num">01</span><h4>Consultas e Filtros</h4>
+          <span class="ex-question">Liste todas as vendas cujo valor seja maior que 500.</span>
+          <span class="ex-chevron">▾</span>
+        </summary>
         <pre><code>SELECT
     id_venda,
     id_cliente,
     valor
 FROM vendas
 WHERE valor &gt; 500;</code></pre>
-      </div>
+      </details>
 
-      <div class="sql-example">
-        <div class="ex-head"><span class="ex-num">02</span><h4>Agregações</h4></div>
-        <p class="ex-question">Quanto cada cliente gastou no total?</p>
+      <details class="sql-example">
+        <summary>
+          <span class="ex-num">02</span><h4>Agregações</h4>
+          <span class="ex-question">Quanto cada cliente gastou no total?</span>
+          <span class="ex-chevron">▾</span>
+        </summary>
         <pre><code>SELECT
     id_cliente,
     SUM(valor) AS total_gasto
 FROM vendas
 GROUP BY id_cliente;</code></pre>
-      </div>
+      </details>
 
-      <div class="sql-example">
-        <div class="ex-head"><span class="ex-num">03</span><h4>JOINs</h4></div>
-        <p class="ex-question">Quais clientes nunca fizeram uma compra?</p>
+      <details class="sql-example">
+        <summary>
+          <span class="ex-num">03</span><h4>JOINs</h4>
+          <span class="ex-question">Quais clientes nunca fizeram uma compra?</span>
+          <span class="ex-chevron">▾</span>
+        </summary>
         <pre><code>SELECT
     c.nome,
     c.cidade
@@ -204,11 +213,14 @@ FROM clientes c
 LEFT JOIN vendas v
     ON c.id_cliente = v.id_cliente
 WHERE v.id_cliente IS NULL;</code></pre>
-      </div>
+      </details>
 
-      <div class="sql-example">
-        <div class="ex-head"><span class="ex-num">04</span><h4>CASE WHEN</h4></div>
-        <p class="ex-question">Classificar cada venda por valor: Alta / Média / Baixa.</p>
+      <details class="sql-example">
+        <summary>
+          <span class="ex-num">04</span><h4>CASE WHEN</h4>
+          <span class="ex-question">Classificar cada venda por valor: Alta / Média / Baixa.</span>
+          <span class="ex-chevron">▾</span>
+        </summary>
         <pre><code>SELECT
     id_venda,
     valor,
@@ -218,11 +230,14 @@ WHERE v.id_cliente IS NULL;</code></pre>
         ELSE 'Baixa'
     END AS classificacao
 FROM vendas;</code></pre>
-      </div>
+      </details>
 
-      <div class="sql-example">
-        <div class="ex-head"><span class="ex-num">05</span><h4>Subqueries</h4></div>
-        <p class="ex-question">Quais clientes gastaram acima da média de todos os clientes?</p>
+      <details class="sql-example">
+        <summary>
+          <span class="ex-num">05</span><h4>Subqueries</h4>
+          <span class="ex-question">Quais clientes gastaram acima da média de todos os clientes?</span>
+          <span class="ex-chevron">▾</span>
+        </summary>
         <pre><code>SELECT
     nome,
     total_gasto
@@ -247,11 +262,14 @@ WHERE total_gasto &gt; (
         GROUP BY c.nome
     ) AS clientes_gastos_media
 );</code></pre>
-      </div>
+      </details>
 
-      <div class="sql-example">
-        <div class="ex-head"><span class="ex-num">06</span><h4>Window Functions</h4></div>
-        <p class="ex-question">Venda anterior, diferença e ranking por cliente.</p>
+      <details class="sql-example">
+        <summary>
+          <span class="ex-num">06</span><h4>Window Functions</h4>
+          <span class="ex-question">Venda anterior, diferença e ranking por cliente.</span>
+          <span class="ex-chevron">▾</span>
+        </summary>
         <pre><code>SELECT
     v.id_venda,
     v.id_cliente,
@@ -269,7 +287,7 @@ WHERE total_gasto &gt; (
         ORDER BY v.valor DESC
     ) AS ranking_cliente
 FROM vendas v;</code></pre>
-      </div>
+      </details>
     </div>
 
     <div class="ai-note" style="margin: 24px 0;">
