@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio — Banco de Dados — Diego Moreira da Silva</title>
+
+<meta name="description" content="Portfólio de Diego Moreira da Silva — estudante de ADS em transição para dados, com foco em SQL, banco de dados e Business Intelligence.">
+
+<!-- Open Graph — controla o preview ao compartilhar no LinkedIn/WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diego Moreira da Silva — Portfólio de Dados">
+<meta property="og:description" content="Estudante de ADS em transição para dados, com foco em SQL, banco de dados e Business Intelligence.">
+<!-- ajuste esta URL se o nome do repositório/domínio final for diferente de "portfolio" -->
+<meta property="og:image" content="https://diegomoreira0997-ops.github.io/dms-portfolio/assets/images/foto-perfil.jpg">
+<meta property="og:url" content="https://diegomoreira0997-ops.github.io/dms-portfolio/">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-row">
+    <div class="logo">diego.silva --data</div>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#sql">SQL</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="hero" style="border-top: none;">
+    <div class="badge">Diego Moreira da Silva · Curitiba, PR</div>
+    <h1>Transformo dados soltos em <span>decisões estruturadas</span>.</h1>
+    <p class="lead">Estudante de Análise e Desenvolvimento de Sistemas (ADS), em transição de carreira para dados — com foco em SQL, banco de dados e Business Intelligence. Aplico experiência prévia em operações, logística e atendimento para estruturar processos e resolver problemas reais de negócio com dados.</p>
+    <div class="hero-cta">
+      <a href="#dms" class="btn primary">Ver projeto principal</a>
+      <a href="#contato" class="btn">Falar comigo</a>
+    </div>
+
+    <div class="app-frame">
+      <img src="assets/images/dms-dashboard-demo.gif" alt="Demonstração do DMS Dashboard em uso" onclick="openLightbox(this.src, this.alt)" />
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="eyebrow">/ sobre</div>
+    <div class="about-layout">
+      <img class="photo-slot" src="assets/images/foto-perfil.jpg" alt="Foto de Diego Moreira da Silva" />
+      <div class="about-text">
+        <p>Antes de migrar para tecnologia, passei quase uma década em operações, logística e atendimento — da linha de frente até funções administrativas e de coordenação. Essa vivência me deu uma visão prática de como processos de negócio funcionam (e onde falham) no dia a dia.</p>
+        <p>Atualmente curso o último período de Análise e Desenvolvimento de Sistemas, com conclusão prevista para o fim de 2026, e estou direcionando essa experiência para dados: SQL, banco de dados, Business Intelligence e automação de processos.</p>
+        <p class="muted">Enquanto trabalhava na Uniopet, identifiquei um problema real de gestão manual de carga horária docente e construí, por iniciativa própria, uma ferramenta para resolvê-lo — hoje o projeto de destaque do meu portfólio.</p>
+        <dl class="facts facts-grid">
+          <div><dt>Formação</dt><dd>ADS — conclusão prevista dez/2026</dd></div>
+          <div><dt>Foco</dt><dd>SQL · Banco de Dados · BI</dd></div>
+          <div><dt>Ferramentas</dt><dd>SQL, Excel avançado, Power BI</dd></div>
+          <div><dt>Disponibilidade</dt><dd>Aberto a oportunidades</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="dms">
+    <div class="eyebrow">/ projeto principal</div>
+    <h2>DMS Dashboard</h2>
+    <p class="section-sub">Sistema de gestão de carga horária docente, construído do zero — sem frameworks, rodando inteiramente no navegador.</p>
+
+    <div class="case-study">
+      <span class="status-pill status-ready">código publicado no GitHub</span>
+
+      <div class="case-grid">
+        <div class="case-block">
+          <div class="label">Problema</div>
+          <p>Instituições de ensino costumam gerir carga horária (CH) e folha docente por planilhas soltas e processos manuais — cálculo de CH, custo de folha e conferência de limites legais feitos à mão, com risco alto de erro e retrabalho.</p>
+        </div>
+        <div class="case-block">
+          <div class="label">Solução</div>
+          <p>Uma ferramenta web construída do zero para consolidar esses dados a partir de uma planilha e automatizar cálculos, alertas e relatórios — identificada e desenvolvida por iniciativa própria durante minha passagem pela Uniopet.</p>
+        </div>
+        <div class="case-block">
+          <div class="label">Como funciona</div>
+          <p>Roda 100% no navegador — nenhum dado é enviado a servidor algum. Calcula CH e custo de folha docente (Base + DSR + Horas de Atividade) a partir de uma planilha .xlsx, em três visões: Executivo (resumo para gestão), Operacional (análise detalhada, gráficos, heatmap professor × curso) e Orçamento (Orçado vs Realizado, em R$ e em CH). Gera alertas automáticos de professores acima do limite legal e permite geração em lote de Termos Aditivos de carga horária.</p>
+        </div>
+        <div class="case-block">
+          <div class="label">Decisões técnicas</div>
+          <p>100% front-end, sem back-end — toda a lógica de parsing, cálculo, gráficos e exportação roda no navegador, o que elimina a necessidade de servidor e mantém os dados no dispositivo do usuário. Projeto organizado em <code>index.html</code>, <code>css/style.css</code> e <code>js/app.js</code>, sem frameworks.</p>
+        </div>
+        <div class="case-block full">
+          <div class="label">Tecnologias</div>
+          <div class="pill-row">
+            <span class="pill">HTML5</span>
+            <span class="pill">CSS3</span>
+            <span class="pill">JavaScript (vanilla)</span>
+            <span class="pill">Chart.js</span>
+            <span class="pill">SheetJS</span>
+            <span class="pill">jsPDF + html2canvas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-note">
+        <div class="label">IA no desenvolvimento</div>
+        <p>Desenvolvido por iniciativa própria, com apoio de IA (Claude, Anthropic) para arquitetura, implementação e revisão de código. As decisões de regras de negócio e requisitos foram definidas por mim.</p>
+      </div>
+
+      <div class="ai-note">
+        <div class="label">Sobre os dados de exemplo</div>
+        <p>Os dados usados para demonstração são 100% fictícios — nomes, CPFs (sem dígito verificador válido), cursos e valores foram gerados aleatoriamente. A ferramenta nasceu de um problema real na Uniopet, mas esta versão de portfólio foi completamente descaracterizada: sem nome, logo, CNPJ ou qualquer dado que identifique a instituição de origem.</p>
+      </div>
+
+      <div class="case-block full" style="margin-bottom: 28px;">
+        <div class="label">Resultado</div>
+        <p>Sistema completo de gestão de carga horária docente: cálculo de CH e folha, alertas automáticos, heatmap professor × curso, Coeficiente de Gini e exportação de relatórios em PDF, Excel e CSV.</p>
+      </div>
+
+      <div class="case-block full">
+        <div class="label">Evidências visuais</div>
+        <div class="app-frame" style="margin-top:12px;">
+          <img src="assets/images/dms-dashboard-demo.gif" alt="Demonstração do DMS Dashboard em uso" onclick="openLightbox(this.src, this.alt)" />
+        </div>
+        <div class="evidence-links">
+          <a href="https://github.com/diegomoreira0997-ops/dms-dashboard" target="_blank">→ Repositório no GitHub</a>
+          <span>Aplicação: em breve</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sql">
+    <div class="eyebrow">/ sql</div>
+    <h2>SQL na prática</h2>
+    <p class="section-sub">Venho praticando SQL de forma consistente, evoluindo de consultas básicas até subqueries e window functions.</p>
+
+    <div class="sql-grid">
+      <div class="card sql-card">
+        <div class="top-row2"><h4>Consultas e Filtros</h4><span class="tag-mini done">praticado</span></div>
+        <p>SELECT, WHERE e ordenação de resultados.</p>
+      </div>
+      <div class="card sql-card">
+        <div class="top-row2"><h4>Agregações</h4><span class="tag-mini done">praticado</span></div>
+        <p>GROUP BY, HAVING e funções de agregação (SUM, COUNT, AVG).</p>
+      </div>
+      <div class="card sql-card">
+        <div class="top-row2"><h4>JOINs</h4><span class="tag-mini done">praticado</span></div>
+        <p>INNER e LEFT JOIN, incluindo tratamento de valores nulos.</p>
+      </div>
+      <div class="card sql-card">
+        <div class="top-row2"><h4>CASE WHEN</h4><span class="tag-mini done">praticado</span></div>
+        <p>Classificação condicional de dados em faixas e categorias.</p>
+      </div>
+      <div class="card sql-card">
+        <div class="top-row2"><h4>Subqueries</h4><span class="tag-mini done">praticado</span></div>
+        <p>Subconsultas correlacionadas e cálculo de valores acima/abaixo da média.</p>
+      </div>
+      <div class="card sql-card">
+        <div class="top-row2"><h4>Window Functions</h4><span class="tag-mini done">praticado</span></div>
+        <p>LAG, LEAD, RANK, DENSE_RANK e ROW_NUMBER com PARTITION BY.</p>
+      </div>
+    </div>
+
+    <p class="sql-stat"><strong>110</strong> desafios resolvidos e documentados, do SELECT básico às window functions.</p>
+
+    <div class="sql-examples">
+      <div class="sql-example">
+        <div class="ex-head"><span class="ex-num">01</span><h4>Consultas e Filtros</h4></div>
+        <p class="ex-question">Liste todas as vendas cujo valor seja maior que 500.</p>
+        <pre><code>SELECT
+    id_venda,
+    id_cliente,
+    valor
+FROM vendas
+WHERE valor &gt; 500;</code></pre>
+      </div>
+
+      <div class="sql-example">
+        <div class="ex-head"><span class="ex-num">02</span><h4>Agregações</h4></div>
+        <p class="ex-question">Quanto cada cliente gastou no total?</p>
+        <pre><code>SELECT
+    id_cliente,
+    SUM(valor) AS total_gasto
+FROM vendas
+GROUP BY id_cliente;</code></pre>
+      </div>
+
+      <div class="sql-example">
+        <div class="ex-head"><span class="ex-num">03</span><h4>JOINs</h4></div>
+        <p class="ex-question">Quais clientes nunca fizeram uma compra?</p>
+        <pre><code>SELECT
+    c.nome,
+    c.cidade
+FROM clientes c
+LEFT JOIN vendas v
+    ON c.id_cliente = v.id_cliente
+WHERE v.id_cliente IS NULL;</code></pre>
+      </div>
+
+      <div class="sql-example">
+        <div class="ex-head"><span class="ex-num">04</span><h4>CASE WHEN</h4></div>
+        <p class="ex-question">Classificar cada venda por valor: Alta / Média / Baixa.</p>
+        <pre><code>SELECT
+    id_venda,
+    valor,
+    CASE
+        WHEN valor &gt;= 500 THEN 'Alta'
+        WHEN valor &gt;= 100 AND valor &lt; 500 THEN 'Média'
+        ELSE 'Baixa'
+    END AS classificacao
+FROM vendas;</code></pre>
+      </div>
+
+      <div class="sql-example">
+        <div class="ex-head"><span class="ex-num">05</span><h4>Subqueries</h4></div>
+        <p class="ex-question">Quais clientes gastaram acima da média de todos os clientes?</p>
+        <pre><code>SELECT
+    nome,
+    total_gasto
+FROM (
+    SELECT
+        c.nome,
+        SUM(v.valor) AS total_gasto
+    FROM vendas v
+    INNER JOIN clientes c
+        ON v.id_cliente = c.id_cliente
+    GROUP BY c.nome
+) AS clientes_gastos
+WHERE total_gasto &gt; (
+    SELECT AVG(total_gasto)
+    FROM (
+        SELECT
+            c.nome,
+            SUM(v.valor) AS total_gasto
+        FROM vendas v
+        INNER JOIN clientes c
+            ON v.id_cliente = c.id_cliente
+        GROUP BY c.nome
+    ) AS clientes_gastos_media
+);</code></pre>
+      </div>
+
+      <div class="sql-example">
+        <div class="ex-head"><span class="ex-num">06</span><h4>Window Functions</h4></div>
+        <p class="ex-question">Venda anterior, diferença e ranking por cliente.</p>
+        <pre><code>SELECT
+    v.id_venda,
+    v.id_cliente,
+    v.valor,
+    LAG(v.valor) OVER(
+        PARTITION BY v.id_cliente
+        ORDER BY v.id_venda
+    ) AS venda_anterior,
+    v.valor - LAG(v.valor) OVER(
+        PARTITION BY v.id_cliente
+        ORDER BY v.id_venda
+    ) AS diferenca,
+    RANK() OVER(
+        PARTITION BY v.id_cliente
+        ORDER BY v.valor DESC
+    ) AS ranking_cliente
+FROM vendas v;</code></pre>
+      </div>
+    </div>
+
+    <div class="ai-note" style="margin: 24px 0;">
+      <div class="label">Metodologia</div>
+      <p>As perguntas dos desafios foram geradas por IA (ChatGPT) para simular cenários de negócio variados — uma forma de praticar SQL de forma deliberada. As consultas foram escritas e validadas por mim.</p>
+    </div>
+
+    <p class="sql-next">Repositório completo com os 110 desafios organizados por categoria: <a href="https://github.com/diegomoreira0997-ops/sql-desafios" target="_blank">github.com/diegomoreira0997-ops/sql-desafios</a></p>
+  </section>
+
+  <section id="projetos">
+    <div class="eyebrow">/ projetos</div>
+    <h2>Projetos aplicados</h2>
+    <p class="section-sub">Poucos projetos, bem documentados — cada um resolvendo um problema real.</p>
+
+    <div class="project-card">
+      <span class="status-pill status-ready">protótipo funcional</span>
+      <h3>Contador de Calorias e Macros</h3>
+      <div class="project-fields">
+        <div><div class="label">Problema</div><p>Falta de uma ferramenta simples e própria para acompanhar consumo calórico e macronutrientes no dia a dia.</p></div>
+        <div><div class="label">Solução</div><p>Aplicação web para registro diário de alimentos, com cálculo automático de calorias e macros.</p></div>
+        <div><div class="label">Tecnologias</div><div class="pill-row"><span class="pill">JavaScript</span><span class="pill">Supabase (SQL)</span><span class="pill">Git/GitHub</span></div></div>
+        <div><div class="label">O que demonstra</div><p>Modelagem de dados em banco relacional, versionamento com Git e capacidade de levar um projeto pessoal do zero ao funcional.</p></div>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/diegomoreira0997-ops/contador-calorias" target="_blank">→ Repositório no GitHub</a>
+        <span style="color:var(--muted); font-family:'JetBrains Mono',monospace; font-size:12.5px;">Demo online: em breve (deploy em andamento)</span>
+      </div>
+      <div class="app-frame">
+        <img src="assets/images/contador-calorias-demo.gif" alt="Contador de Calorias rodando localmente" onclick="openLightbox(this.src, this.alt)" />
+      </div>
+    </div>
+
+    <div class="project-card">
+      <span class="status-pill status-ready">no ar</span>
+      <h3>Site institucional — O Mundo Planejado</h3>
+      <div class="project-fields">
+        <div><div class="label">Problema</div><p>Loja de móveis planejados sem presença digital própria para apresentar seu portfólio de trabalhos e atrair clientes.</p></div>
+        <div><div class="label">Solução</div><p>Site institucional completo: apresentação da empresa, serviços, portfólio de ambientes entregues e contato.</p></div>
+        <div><div class="label">Tecnologias</div><div class="pill-row"><span class="pill">HTML/CSS/JS</span><span class="pill">Cursor (IA)</span></div></div>
+        <div><div class="label">O que demonstra</div><p>Capacidade de entregar um produto real, em produção, usado por um negócio.</p></div>
+      </div>
+      <div class="project-links">
+        <a href="https://omundoplanejado.com" target="_blank">→ Visitar omundoplanejado.com</a>
+      </div>
+      <div class="browser-frame">
+        <div class="bar">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div class="url">omundoplanejado.com</div>
+        </div>
+        <img src="assets/images/site-omundoplanejado.jpg" alt="Home do site O Mundo Planejado" onclick="openLightbox(this.src, this.alt)" />
+      </div>
+    </div>
+  </section>
+
+  <section id="powerbi">
+    <div class="eyebrow">/ formação prática</div>
+    <h2>Power BI — Projetos de Formação</h2>
+    <p class="section-sub">Desenvolvidos durante cursos (DAXUS e Udemy) — projetos de estudo, não experiência profissional aplicada.</p>
+    <div class="bi-grid">
+      <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, 'Acompanhamento de Metas de Vendas')">
+        <img src="assets/images/bi-metas-vendas.jpg" alt="Acompanhamento de Metas de Vendas" />
+        <div class="info">
+          <span class="pill pill-tag">Vendas</span>
+          <h4>Acompanhamento de Metas de Vendas</h4>
+          <p>KPIs de faturamento x meta, tabela por loja e evolução mensal/acumulada, com filtro por ano e filial.</p>
+        </div>
+      </div>
+
+      <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, 'Acompanhamento de Vendas — v1')">
+        <img src="assets/images/bi-vendas-v1.jpg" alt="Acompanhamento de Vendas — v1" />
+        <div class="info">
+          <span class="pill pill-tag">Vendas</span>
+          <h4>Acompanhamento de Vendas — v1</h4>
+          <p>Representatividade por filial, ticket médio, top vendedores, produtos mais vendidos e mapa de vendas.</p>
+        </div>
+      </div>
+
+      <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, 'Acompanhamento de Vendas — v2')">
+        <img src="assets/images/bi-vendas-v2.jpg" alt="Acompanhamento de Vendas — v2" />
+        <div class="info">
+          <span class="pill pill-tag">Vendas</span>
+          <h4>Acompanhamento de Vendas — v2</h4>
+          <p>Visão gerencial regional com faturamento por período, mapa de lojas e detalhamento por loja.</p>
+        </div>
+      </div>
+
+      <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, 'Análise de Vendas — v4')">
+        <img src="assets/images/bi-vendas-v4.jpg" alt="Análise de Vendas — v4" />
+        <div class="info">
+          <span class="pill pill-tag">Vendas</span>
+          <h4>Análise de Vendas — v4</h4>
+          <p>Faturamento, custo e lucro por produto, com quebra por país e por tipo de cliente.</p>
+        </div>
+      </div>
+
+      <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, 'Gestão de Faturamento — Logística')">
+        <img src="assets/images/bi-logistica.jpg" alt="Gestão de Faturamento — Logística" />
+        <div class="info">
+          <span class="pill pill-tag">Logística</span>
+          <h4>Gestão de Faturamento — Logística</h4>
+          <p>Controle de entregas e devoluções: pedidos no prazo x atrasados, motivo de devolução e desempenho por motorista.</p>
+        </div>
+      </div>
+
+      <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, 'Gestão de Lojas')">
+        <img src="assets/images/bi-gestao-lojas.jpg" alt="Gestão de Lojas" />
+        <div class="info">
+          <span class="pill pill-tag">Varejo</span>
+          <h4>Gestão de Lojas</h4>
+          <p>Faturamento e lucro mensal, top produtos, margem por loja e tempo médio de entrega.</p>
+        </div>
+      </div>
+
+      <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, 'Gestão de Orçamento')">
+        <img src="assets/images/bi-orcamento.jpg" alt="Gestão de Orçamento" />
+        <div class="info">
+          <span class="pill pill-tag">Financeiro</span>
+          <h4>Gestão de Orçamento</h4>
+          <p>Orçado x realizado por mês e por centro de custo, com saldo e indicador de performance.</p>
+        </div>
+      </div>
+
+      <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, 'People Analytics')">
+        <img src="assets/images/bi-people-analytics.jpg" alt="People Analytics" />
+        <div class="info">
+          <span class="pill pill-tag">RH</span>
+          <h4>People Analytics</h4>
+          <p>Quadro de funcionários ativos por departamento, avaliação de performance, satisfação e recrutamento.</p>
+        </div>
+      </div>
+
+      <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, 'RH — Pesquisa de Satisfação')">
+        <img src="assets/images/bi-rh.jpg" alt="RH — Pesquisa de Satisfação" />
+        <div class="info">
+          <span class="pill pill-tag">RH</span>
+          <h4>RH — Pesquisa de Satisfação</h4>
+          <p>Satisfação dos colaboradores por faixa etária, fonte de recrutamento e comparativo entre entrevistas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="numeros">
+    <div class="numbers-bar">
+      <div class="number-cell"><div class="n">1</div><div class="l">projeto principal</div></div>
+      <div class="number-cell"><div class="n">2</div><div class="l">projetos aplicados</div></div>
+      <div class="number-cell"><div class="n">9</div><div class="l">dashboards Power BI</div></div>
+      <div class="number-cell"><div class="n">110</div><div class="l">desafios de SQL</div></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="eyebrow">/ skills</div>
+    <h2>Ferramentas e conhecimento</h2>
+    <div class="skills-grid">
+      <div class="skill-cell">
+        <div class="cat">Banco de Dados &amp; SQL</div>
+        <ul>
+          <li>SQL (consultas, JOINs, subqueries, agregações, CASE WHEN)</li>
+          <li>Modelagem relacional</li>
+        </ul>
+      </div>
+      <div class="skill-cell">
+        <div class="cat">Análise &amp; BI</div>
+        <ul>
+          <li>Power BI (DAX, modelagem)</li>
+          <li>Excel avançado</li>
+        </ul>
+      </div>
+      <div class="skill-cell">
+        <div class="cat">Desenvolvimento</div>
+        <ul>
+          <li>JavaScript (vanilla)</li>
+          <li>Git / GitHub</li>
+        </ul>
+      </div>
+      <div class="skill-cell">
+        <div class="cat">Em estudo atualmente</div>
+        <ul>
+          <li class="study">Python (Pandas)</li>
+          <li class="study">Estatística</li>
+          <li class="study">BigQuery</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="contact-box">
+      <h2>Vamos conversar sobre dados?</h2>
+      <p>Curitiba, PR</p>
+      <div class="contact-links">
+        <a href="mailto:diegomoreira0997@gmail.com">diegomoreira0997@gmail.com</a>
+        <a href="https://www.linkedin.com/in/diegos1lva/" target="_blank">linkedin.com/in/diegos1lva</a>
+        <a href="https://github.com/diegomoreira0997-ops" target="_blank">github.com/diegomoreira0997-ops</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>© 2026 Diego Moreira da Silva</footer>
+
+<div id="lightbox" onclick="closeLightbox(event)">
+  <div class="lb-close" onclick="closeLightbox(event)">fechar ✕</div>
+  <img id="lightbox-img" src="" alt="" />
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
