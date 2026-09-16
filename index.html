@@ -138,7 +138,83 @@
     </div>
   </section>
 
-  <section id="sql">
+  <section id="thelook">
+    <div class="eyebrow">/ projeto de dados</div>
+    <h2>TheLook E-commerce — Analytics de Ponta a Ponta</h2>
+    <p class="section-sub">Projeto de Data Analytics construído do zero sobre dados públicos de e-commerce: BigQuery, SQL, modelagem dimensional, DAX e Power BI.</p>
+
+    <div class="case-study">
+      <span class="status-pill status-ready">código e dashboard no GitHub</span>
+
+      <div class="numbers-bar" style="margin-bottom: 28px;">
+        <div class="number-cell"><div class="n">R$10,8Mi</div><div class="l">receita total</div></div>
+        <div class="number-cell"><div class="n">125 mil</div><div class="l">pedidos</div></div>
+        <div class="number-cell"><div class="n">80 mil</div><div class="l">clientes</div></div>
+        <div class="number-cell"><div class="n">R$86,46</div><div class="l">ticket médio</div></div>
+      </div>
+
+      <div class="case-grid">
+        <div class="case-block">
+          <div class="label">Objetivo</div>
+          <p>Analisar o desempenho de um negócio de e-commerce sob diferentes perspectivas — receita, produtos, clientes e região — a partir do dataset público <code>bigquery-public-data.thelook_ecommerce</code>.</p>
+        </div>
+        <div class="case-block">
+          <div class="label">Modelo de dados</div>
+          <p>Modelo dimensional (esquema estrela): <strong>FATO_VENDAS</strong> no centro (1 linha = 1 item vendido, 181.703 linhas), relacionada a <strong>DIM_CLIENTE</strong>, <strong>DIM_PRODUTO</strong> e <strong>DIM_DATA</strong>.</p>
+        </div>
+        <div class="case-block">
+          <div class="label">SQL &amp; BigQuery</div>
+          <p>Consultas evoluindo de contagens simples até KPIs mensais, receita por categoria/marca/região e detecção de clientes sem pedidos e produtos nunca vendidos — organizadas em blocos progressivos no repositório.</p>
+        </div>
+        <div class="case-block">
+          <div class="label">Modelagem &amp; DAX</div>
+          <p>Medidas próprias (Receita Total, Pedidos, Clientes, Ticket Médio, Itens Vendidos) construídas sobre o modelo estrela, alimentando as 3 páginas do dashboard.</p>
+        </div>
+        <div class="case-block full">
+          <div class="label">Tecnologias</div>
+          <div class="pill-row">
+            <span class="pill">BigQuery</span>
+            <span class="pill">SQL</span>
+            <span class="pill">Modelagem Dimensional</span>
+            <span class="pill">Power BI</span>
+            <span class="pill">DAX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-block full">
+        <div class="label">Dashboard — 3 páginas</div>
+        <div class="bi-grid">
+          <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, this.querySelector('h4').textContent)">
+            <img src="assets/images/thelook-visao-geral.jpg" alt="Visão Geral" />
+            <div class="info">
+              <h4>Visão Geral</h4>
+              <p>Receita, clientes, pedidos, ticket médio, evolução mensal e receita por departamento/categoria.</p>
+            </div>
+          </div>
+          <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, this.querySelector('h4').textContent)">
+            <img src="assets/images/thelook-produtos.jpg" alt="Produtos & Vendas" />
+            <div class="info">
+              <h4>Produtos &amp; Vendas</h4>
+              <p>Receita por produto, marca e categoria, itens vendidos e detalhamento tabular dos produtos.</p>
+            </div>
+          </div>
+          <div class="bi-card" onclick="openLightbox(this.querySelector('img').src, this.querySelector('h4').textContent)">
+            <img src="assets/images/thelook-regional.jpg" alt="Performance Regional" />
+            <div class="info">
+              <h4>Performance Regional</h4>
+              <p>Clientes e receita por região, com distribuição geográfica e detalhamento por cidade/estado.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="evidence-links" style="margin-top: 20px;">
+        <a href="https://github.com/diegomoreira0997-ops/thelook-end-to-end-analytics" target="_blank">→ Repositório no GitHub</a>
+        <span>Dashboard interativo: em breve (aguardando publicação no Power BI)</span>
+      </div>
+    </div>
+  </section>
     <div class="eyebrow">/ sql</div>
     <h2>SQL na prática</h2>
     <p class="section-sub">Venho praticando SQL de forma consistente, evoluindo de consultas básicas até subqueries e window functions.</p>
@@ -433,7 +509,7 @@ FROM vendas v;</code></pre>
 
   <section id="numeros">
     <div class="numbers-bar">
-      <div class="number-cell"><div class="n">1</div><div class="l">projeto principal</div></div>
+      <div class="number-cell"><div class="n">2</div><div class="l">projetos principais</div></div>
       <div class="number-cell"><div class="n">2</div><div class="l">projetos aplicados</div></div>
       <div class="number-cell"><div class="n">9</div><div class="l">dashboards Power BI</div></div>
       <div class="number-cell"><div class="n">110</div><div class="l">desafios de SQL</div></div>
@@ -448,7 +524,8 @@ FROM vendas v;</code></pre>
         <div class="cat">Banco de Dados &amp; SQL</div>
         <ul>
           <li>SQL (consultas, JOINs, subqueries, agregações, CASE WHEN)</li>
-          <li>Modelagem relacional</li>
+          <li>Modelagem relacional e dimensional</li>
+          <li>BigQuery (Google Cloud)</li>
         </ul>
       </div>
       <div class="skill-cell">
@@ -470,7 +547,6 @@ FROM vendas v;</code></pre>
         <ul>
           <li class="study">Python (Pandas)</li>
           <li class="study">Estatística</li>
-          <li class="study">BigQuery</li>
         </ul>
       </div>
     </div>
