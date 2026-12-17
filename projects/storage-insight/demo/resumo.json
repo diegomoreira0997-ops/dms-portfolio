@@ -1,0 +1,169 @@
+﻿{
+  "SchemaVersion": 1,
+  "SourceLabel": "dados-demo",
+  "GeneratedUtc": "2026-12-16T21:57:06.9043406Z",
+  "FileCount": 16,
+  "DirectoryCount": 7,
+  "TotalBytes": 13910000,
+  "StaleDays": 180,
+  "StaleFileCount": 6,
+  "StaleBytes": 8508000,
+  "SkippedLinks": 0,
+  "UnreadableDirectories": 0,
+  "Folders": [
+    {
+      "Name": "Marketing",
+      "Count": 3,
+      "Bytes": 5112000
+    },
+    {
+      "Name": "Operacoes",
+      "Count": 3,
+      "Bytes": 3748000
+    },
+    {
+      "Name": "Arquivo",
+      "Count": 3,
+      "Bytes": 2700000
+    },
+    {
+      "Name": "Financeiro",
+      "Count": 3,
+      "Bytes": 2142000
+    },
+    {
+      "Name": "Projetos",
+      "Count": 4,
+      "Bytes": 208000
+    }
+  ],
+  "Extensions": [
+    {
+      "Name": ".bin",
+      "Count": 3,
+      "Bytes": 8200000
+    },
+    {
+      "Name": ".dat",
+      "Count": 1,
+      "Bytes": 2100000
+    },
+    {
+      "Name": ".log",
+      "Count": 2,
+      "Bytes": 2100000
+    },
+    {
+      "Name": ".csv",
+      "Count": 3,
+      "Bytes": 1272000
+    },
+    {
+      "Name": ".json",
+      "Count": 1,
+      "Bytes": 180000
+    },
+    {
+      "Name": ".txt",
+      "Count": 5,
+      "Bytes": 50000
+    },
+    {
+      "Name": "(sem extensao)",
+      "Count": 1,
+      "Bytes": 8000
+    }
+  ],
+  "LargestFiles": [
+    {
+      "RelativePath": "Marketing\\video-demonstrativo.bin",
+      "Folder": "Marketing",
+      "Extension": ".bin",
+      "Bytes": 4200000,
+      "ModifiedUtc": "2026-09-17T21:52:16.3745529Z",
+      "AgeDays": 90,
+      "Stale": false
+    },
+    {
+      "RelativePath": "Operacoes\\backup-demonstrativo.bin",
+      "Folder": "Operacoes",
+      "Extension": ".bin",
+      "Bytes": 3100000,
+      "ModifiedUtc": "2025-11-11T21:52:16.5409286Z",
+      "AgeDays": 400,
+      "Stale": true
+    },
+    {
+      "RelativePath": "Financeiro\\exportacao-antiga.dat",
+      "Folder": "Financeiro",
+      "Extension": ".dat",
+      "Bytes": 2100000,
+      "ModifiedUtc": "2025-10-22T21:52:16.2769566Z",
+      "AgeDays": 420,
+      "Stale": true
+    },
+    {
+      "RelativePath": "Arquivo\\registro-antigo.log",
+      "Folder": "Arquivo",
+      "Extension": ".log",
+      "Bytes": 1500000,
+      "ModifiedUtc": "2024-12-16T21:52:16.6089815Z",
+      "AgeDays": 730,
+      "Stale": true
+    },
+    {
+      "RelativePath": "Arquivo\\exportacao-historica.csv",
+      "Folder": "Arquivo",
+      "Extension": ".csv",
+      "Bytes": 1200000,
+      "ModifiedUtc": "2025-08-03T21:52:16.6497539Z",
+      "AgeDays": 500,
+      "Stale": true
+    },
+    {
+      "RelativePath": "Marketing\\imagem-demonstrativa.bin",
+      "Folder": "Marketing",
+      "Extension": ".bin",
+      "Bytes": 900000,
+      "ModifiedUtc": "2026-11-16T21:52:16.3965200Z",
+      "AgeDays": 30,
+      "Stale": false
+    },
+    {
+      "RelativePath": "Operacoes\\log-aplicacao.log",
+      "Folder": "Operacoes",
+      "Extension": ".log",
+      "Bytes": 600000,
+      "ModifiedUtc": "2026-06-09T21:52:16.4296747Z",
+      "AgeDays": 190,
+      "Stale": true
+    },
+    {
+      "RelativePath": "Projetos\\exportacao.json",
+      "Folder": "Projetos",
+      "Extension": ".json",
+      "Bytes": 180000,
+      "ModifiedUtc": "2026-10-17T21:52:16.5526187Z",
+      "AgeDays": 60,
+      "Stale": false
+    },
+    {
+      "RelativePath": "Operacoes\\inventario.csv",
+      "Folder": "Operacoes",
+      "Extension": ".csv",
+      "Bytes": 48000,
+      "ModifiedUtc": "2026-12-11T21:52:16.3998342Z",
+      "AgeDays": 5,
+      "Stale": false
+    },
+    {
+      "RelativePath": "Financeiro\\orcamento.csv",
+      "Folder": "Financeiro",
+      "Extension": ".csv",
+      "Bytes": 24000,
+      "ModifiedUtc": "2026-12-01T21:52:16.2025173Z",
+      "AgeDays": 15,
+      "Stale": false
+    }
+  ]
+}
